@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testimonials | AbdulMuiz Olayiwola</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;400;700;800&family=JetBrains+Mono&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-[#050505] text-white">
+    <header class="fixed top-0 w-full z-50 transition-all duration-300 border-b border-white/5 bg-black/80 backdrop-blur-md">
+        <nav class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-extrabold tracking-tighter hover:opacity-80 transition-opacity">
+                OLASTECH<span class="text-blue-500">.</span>
+            </a>
+            <div class="hidden md:flex items-center gap-10 text-[11px] font-bold uppercase tracking-[0.2em]">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="testimonial.html" class="text-blue-500">Testimonial</a>
+                <a href="why-choose-me.html">Why Choose Me</a>
+                <a href="contact.html">Contact Us</a>
+                <a href="https://calendly.com/olas-tech/30min" target="_blank" class="bg-white text-black px-5 py-2 hover:bg-blue-500 hover:text-white transition-all">Book a Call</a>
+            </div>
+            <button id="menu-btn" class="md:hidden">
+                <i data-lucide="menu"></i>
+            </button>
+        </nav>
+        <div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-black border-b border-white/10 p-10 flex flex-col gap-6 text-sm font-bold uppercase tracking-widest">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="testimonial.html">Testimonial</a>
+            <a href="why-choose-me.html">Why Choose Me</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="https://calendly.com/olas-tech/30min" target="_blank">Book a Call</a>
+        </div>
+    </header>
+
+    <main class="pt-40 pb-40">
+        <section class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-24 animate-fade-in">
+                <h2 class="text-[10px] font-black uppercase tracking-[0.4em] text-blue-500 mb-6">Market Validation</h2>
+                <h3 class="text-5xl md:text-7xl font-extrabold tracking-tighter leading-none mb-10">Real Results<span class="text-gray-600">.</span></h3>
+                <p class="text-xl text-gray-400 max-w-2xl mx-auto leading-relaxed">Hear directly from the founders and executives whose digital infrastructures we have transformed.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="animate-fade-in stagger-1">
+                    <div class="aspect-[9/16] w-full border border-white/10 bg-white/5 overflow-hidden">
+                        <iframe 
+                            src="https://drive.google.com/file/d/1-9xILRIAJOJ1_dcDjHvCHDIm91PDg5mL/preview" 
+                            class="w-full h-full border-0" 
+                            allow="autoplay">
+                        </iframe>
+                    </div>
+                </div>
+                <div class="animate-fade-in stagger-2">
+                    <div class="aspect-[9/16] w-full border border-white/10 bg-white/5 overflow-hidden">
+                        <iframe 
+                            src="https://drive.google.com/file/d/1qkzkKvN_N8ShFD-PZtEyWWRAtfStZyaG/preview" 
+                            class="w-full h-full border-0" 
+                            allow="autoplay">
+                        </iframe>
+                    </div>
+                </div>
+                <div class="animate-fade-in stagger-3">
+                    <div class="aspect-[9/16] w-full border border-white/10 bg-white/5 overflow-hidden">
+                        <iframe 
+                            src="https://drive.google.com/file/d/1wXnrcNlCvOyHMmHWaIUYtu45qVVJTQ38/preview" 
+                            class="w-full h-full border-0" 
+                            allow="autoplay">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-black border-t border-white/5 py-20">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-16">
+            <div class="col-span-2">
+                <div class="text-2xl font-black mb-6">OLASTECH<span class="text-blue-500">.</span></div>
+                <div class="flex gap-4">
+                    <a href="https://github.com/Moshood-Olayiwola-Abdul-Muiz" target="_blank" class="w-10 h-10 border border-white/10 flex items-center justify-center hover:bg-white hover:text-black transition-all"><i data-lucide="github" size="18"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 pt-20 text-[10px] text-gray-600 font-bold tracking-widest uppercase">
+            &copy; 2026 AbdulMuiz Olayiwola Moshood.
+        </div>
+    </footer>
+
+    <script type="importmap">
+    {
+      "imports": {
+        "@google/genai": "https://esm.sh/@google/genai@1.41.0"
+      }
+    }
+    </script>
+    <script type="module" src="script.js"></script>
+    <script>lucide.createIcons();</script>
+</body>
+</html>

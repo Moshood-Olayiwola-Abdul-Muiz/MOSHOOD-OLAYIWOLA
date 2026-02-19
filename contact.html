@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | AbdulMuiz Olayiwola</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;400;700;800&family=JetBrains+Mono&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-[#050505] text-white">
+    <header class="fixed top-0 w-full z-50 transition-all duration-300 border-b border-white/5 bg-black/80 backdrop-blur-md">
+        <nav class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-extrabold tracking-tighter hover:opacity-80 transition-opacity">
+                OLASTECH<span class="text-blue-500">.</span>
+            </a>
+            <div class="hidden md:flex items-center gap-10 text-[11px] font-bold uppercase tracking-[0.2em]">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="testimonial.html">Testimonial</a>
+                <a href="why-choose-me.html">Why Choose Me</a>
+                <a href="contact.html" class="text-blue-500">Contact Us</a>
+                <a href="https://calendly.com/olas-tech/30min" target="_blank" class="bg-white text-black px-5 py-2 hover:bg-blue-500 hover:text-white transition-all">Book a Call</a>
+            </div>
+            <button id="menu-btn" class="md:hidden">
+                <i data-lucide="menu"></i>
+            </button>
+        </nav>
+        <div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-black border-b border-white/10 p-10 flex flex-col gap-6 text-sm font-bold uppercase tracking-widest">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="testimonial.html">Testimonial</a>
+            <a href="why-choose-me.html">Why Choose Me</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="https://calendly.com/olas-tech/30min" target="_blank">Book a Call</a>
+        </div>
+    </header>
+
+    <main class="pt-40 pb-40">
+        <section class="max-w-5xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-24 items-center">
+                <div class="animate-fade-in">
+                    <h2 class="text-[10px] font-black uppercase tracking-[0.4em] text-blue-500 mb-6">Contact Protocol</h2>
+                    <h3 class="text-6xl md:text-8xl font-extrabold tracking-tighter mb-10 leading-none uppercase">Scale <br/><span class="text-gray-600">Or Decay.</span></h3>
+                    <p class="text-xl text-gray-500 mb-12 font-medium">Limited availability for Q4 strategic audits. Secure your node now.</p>
+                    
+                    <div class="space-y-8">
+                        <div class="flex items-center gap-5 text-gray-400 font-bold">
+                            <i data-lucide="mail" class="text-blue-500"></i>
+                            contact.officialolastech@gmail.com
+                        </div>
+                        <a href="https://wa.me/2348039472326" target="_blank" class="inline-flex items-center gap-5 bg-green-500 text-white px-8 py-4 font-black uppercase tracking-widest hover:bg-green-600 transition-all">
+                            <i data-lucide="phone"></i>
+                            WhatsApp Quick Link
+                        </a>
+                        <div class="pt-10 flex gap-6">
+                            <a href="https://www.linkedin.com/in/abdul-muiz-moshood-9765113b0" target="_blank" class="hover:text-blue-500 transition-colors"><i data-lucide="linkedin"></i></a>
+                            <a href="https://x.com/moshood_ola01" target="_blank" class="hover:text-blue-500 transition-colors"><i data-lucide="twitter"></i></a>
+                            <a href="https://www.upwork.com/freelancers/~014c393a7fe5ecf925" target="_blank" class="hover:text-blue-500 transition-colors"><i data-lucide="briefcase"></i></a>
+                            <a href="https://t.me/OlasTech_01" target="_blank" class="hover:text-blue-500 transition-colors"><i data-lucide="send"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white/[0.03] border border-white/10 p-10 animate-fade-in stagger-1">
+                    <form id="contact-form" class="space-y-6">
+                        <div>
+                            <label class="text-[10px] font-black uppercase tracking-widest text-gray-500 mb-2 block">Identity (Name)</label>
+                            <input type="text" id="name" required class="w-full bg-white/5 border border-white/10 p-4 outline-none focus:border-blue-500 transition-all text-sm font-bold">
+                        </div>
+                        <div>
+                            <label class="text-[10px] font-black uppercase tracking-widest text-gray-500 mb-2 block">Global Comms (Email)</label>
+                            <input type="email" id="email" required class="w-full bg-white/5 border border-white/10 p-4 outline-none focus:border-blue-500 transition-all text-sm font-bold">
+                        </div>
+                        <div>
+                            <label class="text-[10px] font-black uppercase tracking-widest text-gray-500 mb-2 block">Objective (Message)</label>
+                            <textarea id="message" rows="5" required class="w-full bg-white/5 border border-white/10 p-4 outline-none focus:border-blue-500 transition-all text-sm font-bold"></textarea>
+                        </div>
+                        <button type="submit" id="submit-btn" class="w-full bg-white text-black py-5 font-black uppercase tracking-widest hover:bg-blue-500 hover:text-white transition-all flex items-center justify-center gap-3">
+                            <span id="btn-text">Initiate Transmission</span>
+                            <div id="btn-spinner" class="hidden w-5 h-5 border-2 border-black border-t-transparent rounded-full animate-spin"></div>
+                        </button>
+                    </form>
+                    <div id="form-success" class="hidden mt-6 p-4 bg-blue-500/10 border border-blue-500/20 text-blue-500 text-xs font-black uppercase tracking-widest text-center animate-fade-in">
+                        Transmission Successful. The Architect will respond shortly.
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-black border-t border-white/5 py-20">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-16">
+            <div class="col-span-2">
+                <div class="text-2xl font-black mb-6">OLASTECH<span class="text-blue-500">.</span></div>
+                <div class="flex gap-4">
+                    <a href="https://github.com/Moshood-Olayiwola-Abdul-Muiz" target="_blank" class="w-10 h-10 border border-white/10 flex items-center justify-center hover:bg-white hover:text-black transition-all"><i data-lucide="github" size="18"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 pt-20 text-[10px] text-gray-600 font-bold tracking-widest uppercase">
+            &copy; 2026 AbdulMuiz Olayiwola Moshood.
+        </div>
+    </footer>
+
+    <script type="importmap">
+    {
+      "imports": {
+        "@google/genai": "https://esm.sh/@google/genai@1.41.0"
+      }
+    }
+    </script>
+    <script type="module" src="script.js"></script>
+    <script>lucide.createIcons();</script>
+</body>
+</html>
