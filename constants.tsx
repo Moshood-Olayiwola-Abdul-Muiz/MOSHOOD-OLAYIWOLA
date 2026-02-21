@@ -35,7 +35,7 @@ export const SOCIAL_LINKS = {
   twitter: "https://x.com/moshood_ola01",
   upwork: "https://www.upwork.com/freelancers/~014c393a7fe5ecf925",
   telegram: "https://t.me/OlasTech_01",
-  whatsapp: "https://wa.me/2348039472326",
+  whatsapp: "https://wa.me/15406880337",
   email: "mailto:contact.officialolastech@gmail.com",
   calendly: "https://calendly.com/olas-tech/30min",
   discord: "https://discord.com/users/olastech001"

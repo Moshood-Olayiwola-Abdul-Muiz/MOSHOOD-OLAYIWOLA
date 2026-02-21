@@ -38,7 +38,7 @@ const sendToWhatsApp = () => {
     if (!waInput) return;
     const text = waInput.value.trim();
     if (text) {
-        window.open(`https://wa.me/2348039472326?text=${encodeURIComponent(text)}`, '_blank');
+        window.open(`https://wa.me/15406880337?text=${encodeURIComponent(text)}`, '_blank');
         waInput.value = '';
         if (waChat) waChat.classList.add('hidden');
     }

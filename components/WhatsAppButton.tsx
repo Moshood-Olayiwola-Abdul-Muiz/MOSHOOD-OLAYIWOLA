@@ -8,7 +8,7 @@ const WhatsAppButton: React.FC = () => {
 
   const handleSend = () => {
     if (message.trim()) {
-      window.open(`https://wa.me/2348039472326?text=${encodeURIComponent(message)}`, '_blank');
+      window.open(`https://wa.me/15406880337?text=${encodeURIComponent(message)}`, '_blank');
       setMessage('');
       setIsOpen(false);
     }
